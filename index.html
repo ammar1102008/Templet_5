@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- JS -->
+        <script src="./js/index.js" defer></script>
+        <!-- Style -->
+        <link rel="stylesheet" href="./css/all.min.css" />
+        <link rel="stylesheet" href="./css/normalize.css" />
+        <link rel="stylesheet" href="./css/index.css" />
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <title>Special Design</title>
+    </head>
+    <body>
+        <!-- Start Settings Box -->
+        <div class="settings-box">
+            <div class="toggle">
+                <i class="fa-solid fa-gear"></i>
+            </div>
+            <div class="settings-content">
+                <div class="option-box">
+                    <h3>Colors</h3>
+                    <ul class="colors-list">
+                        <li class="active" data-color="#10b981"></li>
+                        <li data-color="#6366f1"></li>
+                        <li data-color="#f59e0b"></li>
+                        <li data-color="#ec4899"></li>
+                        <li data-color="#0ea5e9"></li>
+                    </ul>
+                </div>
+                <div class="option-box">
+                    <h3>Random Backgrounds</h3>
+                    <div class="options">
+                        <span class="yes active" data-background="yes">✔</span>
+                        <span class="no" data-background="no">✖</span>
+                    </div>
+                </div>
+                <div class="option-box">
+                    <h3>Show Bullets</h3>
+                    <div class="bullets-options">
+                        <span class="yes active" data-display="yes">✔</span>
+                        <span class="no" data-display="no">✖</span>
+                    </div>
+                </div>
+                <div class="reset-option">Reset Options</div>
+            </div>
+        </div>
+        <!-- End Settings Box -->
+
+        <!-- Start Navigation Bullets -->
+        <div class="nav-bullets">
+            <div class="bullet" data-section=".about-us">
+                <div class="tooltip">About Us</div>
+            </div>
+            <div class="bullet" data-section=".skills">
+                <div class="tooltip">My Skills</div>
+            </div>
+            <div class="bullet" data-section=".gallery">
+                <div class="tooltip">Our Gallery</div>
+            </div>
+            <div class="bullet" data-section=".features">
+                <div class="tooltip">Our Features</div>
+            </div>
+        </div>
+        <!-- End Navigation Bullets -->
+
+        <!-- Start Landing Page -->
+        <div class="landing">
+            <div class="overlay"></div>
+            <div class="container">
+                <header>
+                    <div class="logo">Special<span>Design</span></div>
+                    <i class="fas fa-bars toggle-menu"></i>
+                    <ul class="links">
+                        <li>
+                            <a class="active" href="#" data-section=".about-us"
+                                >About Us</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#" data-section=".skills">My Skills</a>
+                        </li>
+                        <li>
+                            <a href="#" data-section=".gallery">Our Gallery</a>
+                        </li>
+                        <li>
+                            <a href="#" data-section=".features"
+                                >Our Features</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#" data-section=".testimonials"
+                                >Testimonials</a
+                            >
+                        </li>
+                    </ul>
+                </header>
+            </div>
+            <div class="intro-text">
+                <h1>WE ARE <span>CREATIVE</span> AGENCY</h1>
+                <p>
+                    We craft modern, fast, and responsive digital experiences
+                    that turn ideas into reality with clean code and bold
+                    design.
+                </p>
+            </div>
+        </div>
+        <!-- End Landing Page -->
+
+        <!-- Start About Us -->
+        <div class="container">
+            <div class="about-us">
+                <div class="info-box">
+                    <h2>About Us</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Tempore earum nulla unde aliquam aut itaque ipsam, ad,
+                        fugiat mollitia magnam architecto totam cupiditate vitae
+                        error fugit esse nam libero cumque!
+                    </p>
+                </div>
+                <div class="img-box">
+                    <img src="./imgs/contact.png" alt="Creativity Concept" />
+                </div>
+            </div>
+        </div>
+        <!-- End About Us -->
+
+        <!-- Start Our Skills -->
+        <div class="skills">
+            <div class="container">
+                <h2>My Skills</h2>
+                <div class="skills-box">
+                    <div class="skill-name">HTML</div>
+                    <div class="skill-progress">
+                        <span data-progress="90%"></span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skill-name">CSS</div>
+                    <div class="skill-progress">
+                        <span data-progress="80%"></span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skill-name">JS</div>
+                    <div class="skill-progress">
+                        <span data-progress="60%"></span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skill-name">Bootstrap</div>
+                    <div class="skill-progress">
+                        <span data-progress="50%"></span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skill-name">Python</div>
+                    <div class="skill-progress">
+                        <span data-progress="40%"></span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skill-name">React</div>
+                    <div class="skill-progress">
+                        <span data-progress="70%"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Our Skills -->
+
+        <!-- Start Gallery -->
+        <div class="gallery">
+            <div class="container">
+                <h2>Our Gallery</h2>
+                <div class="img-box">
+                    <img
+                        src="./imgs/wallpaperflare.com_wallpaper (2).jpg"
+                        alt="One"
+                    />
+                    <img
+                        src="./imgs/wallpaperflare.com_wallpaper (2).jpg"
+                        alt="Two"
+                    />
+                    <img
+                        src="./imgs/wallpaperflare.com_wallpaper (2).jpg"
+                        alt="Three"
+                    />
+                    <img
+                        src="./imgs/wallpaperflare.com_wallpaper (2).jpg"
+                        alt="Four"
+                    />
+                    <img
+                        src="./imgs/wallpaperflare.com_wallpaper (2).jpg"
+                        alt="Five"
+                    />
+                    <img
+                        src="./imgs/wallpaperflare.com_wallpaper (2).jpg"
+                        alt="Six"
+                    />
+                    <img
+                        src="./imgs/wallpaperflare.com_wallpaper (2).jpg"
+                        alt="Seven"
+                    />
+                    <img
+                        src="./imgs/wallpaperflare.com_wallpaper (2).jpg"
+                        alt="Eight"
+                    />
+                </div>
+            </div>
+        </div>
+        <!-- End Gallery -->
+
+        <!-- Start Timeline -->
+        <div class="timeline">
+            <div class="container">
+                <div class="timeline-content">
+                    <div class="year">2025</div>
+                    <div class="left">
+                        <div class="content">
+                            <h2>The Art of Programming</h2>
+                            <p>
+                                Programming is the process of designing and
+                                building software to solve problems or perform
+                                specific tasks. It involves writing
+                                instructions, called code, that a computer can
+                                understand.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="right">
+                        <div class="content">
+                            <h2>Work</h2>
+                            <p>
+                                Programming is more than just writing code; it's
+                                a creative and logical activity that requires
+                                problem-solving skills, attention to detail, and
+                                innovative thinking.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="year">2024</div>
+                    <div class="clearfix"></div>
+                    <div class="left">
+                        <div class="content">
+                            <h2>Work</h2>
+                            <p>
+                                Programming is more than just writing code; it's
+                                a creative and logical activity that requires
+                                problem-solving skills, attention to detail, and
+                                innovative thinking.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="right">
+                        <div class="content">
+                            <h2>The Art of Programming</h2>
+                            <p>
+                                Programming is the process of designing and
+                                building software to solve problems or perform
+                                specific tasks. It involves writing
+                                instructions, called code, that a computer can
+                                understand.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="year">2023</div>
+                    <div class="clearfix"></div>
+                    <div class="left">
+                        <div class="content">
+                            <h2>Work</h2>
+                            <p>
+                                Programming is more than just writing code; it's
+                                a creative and logical activity that requires
+                                problem-solving skills, attention to detail, and
+                                innovative thinking.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Timeline -->
+
+        <!-- Start Features -->
+        <div class="features">
+            <div class="container">
+                <h2>Our Features</h2>
+                <div class="content">
+                    <div class="feat-box">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Development</h3>
+                        <p>
+                            Clean, scalable, and modern web development tailored
+                            to your business needs.
+                        </p>
+                    </div>
+                    <div class="feat-box">
+                        <i class="fa-solid fa-comments-dollar"></i>
+                        <h3>Marketing</h3>
+                        <p>
+                            Smart digital strategies to grow your brand and
+                            reach your target audience.
+                        </p>
+                    </div>
+                    <div class="feat-box">
+                        <i class="fa-solid fa-wifi"></i>
+                        <h3>Hosting</h3>
+                        <p>
+                            Fast, reliable, and secure hosting solutions with
+                            99.9% uptime.
+                        </p>
+                    </div>
+                    <div class="feat-box">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <h3>Mobile Develop</h3>
+                        <p>
+                            Responsive designs and mobile-first experiences
+                            across all devices.
+                        </p>
+                    </div>
+                    <div class="feat-box">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <h3>Cloud and Servers</h3>
+                        <p>
+                            Modern cloud infrastructure for smooth scaling and
+                            high performance.
+                        </p>
+                    </div>
+                    <div class="feat-box">
+                        <i class="fa-solid fa-globe"></i>
+                        <h3>SEO</h3>
+                        <p>
+                            Search engine optimization to boost your visibility
+                            and rankings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Features -->
+
+        <!-- Start Testimonials -->
+        <div class="testimonials">
+            <div class="container">
+                <h2>Testimonials</h2>
+                <div class="content">
+                    <div class="ts-box">
+                        <p>
+                            I am very happy with the product; it's amazing, I
+                            received it very fast, and the price was great.
+                        </p>
+                        <div class="person-info">
+                            <img
+                                src="https://placehold.jp/0f172a/ffffff/80x80.png"
+                                alt="Ammar Ayman"
+                            />
+                            <div>
+                                <h4>Ammar Ayman</h4>
+                                <p>CEO At Worker Company</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ts-box">
+                        <p>
+                            I am very happy with the product; it's amazing, I
+                            received it very fast, and the price was great.
+                        </p>
+                        <div class="person-info">
+                            <img
+                                src="https://placehold.jp/0f172a/ffffff/80x80.png"
+                                alt="Sherief Ashraf"
+                            />
+                            <div>
+                                <h4>Sherief Ashraf</h4>
+                                <p>CEO At Apple</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ts-box">
+                        <p>
+                            I am very happy with the product; it's amazing, I
+                            received it very fast, and the price was great.
+                        </p>
+                        <div class="person-info">
+                            <img
+                                src="https://placehold.jp/0f172a/ffffff/80x80.png"
+                                alt="Ahmed Ayman"
+                            />
+                            <div>
+                                <h4>Ahmed Ayman</h4>
+                                <p>CEO At Amazon</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Testimonials -->
+
+        <!-- Start Contact -->
+        <div class="contact">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <form action="">
+                    <div class="left">
+                        <input
+                            type="text"
+                            placeholder="Your Name"
+                            name="username"
+                        />
+                        <input
+                            type="text"
+                            placeholder="Your Phone"
+                            name="phone"
+                        />
+                        <input
+                            type="email"
+                            placeholder="Your Email"
+                            name="email"
+                        />
+                        <input
+                            type="text"
+                            placeholder="Subject"
+                            name="subject"
+                        />
+                    </div>
+                    <div class="right">
+                        <textarea
+                            name="message"
+                            placeholder="Your Message"
+                        ></textarea>
+                        <input type="submit" value="Send Message" />
+                    </div>
+                </form>
+            </div>
+        </div>
+        <!-- End Contact -->
+
+        <!-- Start Footer -->
+        <footer>
+            <div class="container">
+                <div>
+                    Created By
+                    <span>Ammar Ayman <i class="fa-solid fa-crown"></i></span>
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+    </body>
+</html>
